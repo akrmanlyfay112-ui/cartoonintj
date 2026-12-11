@@ -1,0 +1,15 @@
+[[edge_functions]]
+function = "visitor-track"
+path = "/api/visitor-track"
+
+[[edge_functions]]
+function = "search-track"
+path = "/api/search-track"
+
+[[edge_functions]]
+function = "content-track"
+path = "/api/content-track"
+
+[[edge_functions]]
+function = "go"
+path = "/api/go"
