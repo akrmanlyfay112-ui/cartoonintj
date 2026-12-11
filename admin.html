@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>لوحة الإدارة | Cartoon_Intj</title><link rel="icon" href="favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#08060f;--panel:#140f26;--panel2:#1c1532;--line:#33264f;--text:#f5f0ff;--muted:#b7a9d0;--purple:#9b6bff;--pink:#ef6cc8;--orange:#d98a45;--yellow:#d6b65c;--green:#55d6a2;--red:#ff7185}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#21133d 0,transparent 45%),var(--bg);color:var(--text);font-family:Cairo, sans-serif;min-height:100vh}.wrap{max-width:1120px;margin:auto;padding:26px 18px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px}.brand{font-size:23px;font-weight:900}.brand span{color:var(--purple)}a{color:#c9aaff}.panel{background:rgba(20,15,38,.94);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 16px 50px #0005}.muted{color:var(--muted);font-size:14px}.hidden{display:none!important}h1{font-size:25px;margin:0 0 8px}h2{font-size:19px;margin:0 0 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.field{margin:12px 0}label{display:block;color:#d9c9f5;font-size:13px;margin-bottom:6px}input,textarea,select{width:100%;background:#0d0918;border:1px solid var(--line);border-radius:10px;color:white;padding:12px;font:inherit;outline:none}textarea{min-height:120px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--purple)}button,.btn{border:0;border-radius:10px;padding:11px 17px;background:linear-gradient(110deg,#8054e8,#b65de0);color:white;font:700 14px Cairo;cursor:pointer;text-decoration:none;display:inline-block}button.secondary{background:#302348;border:1px solid var(--line)}button:not(.secondary):not(.danger){box-shadow:0 4px 18px #9b6bff22} .notice{border-color:#6b4c28} .tabs button[data-tab="settings"]{border-color:#6b4c28;color:#f1c88d}button.danger{background:#642a40}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tabs button.active{outline:2px solid #c5a7ff}.status{margin-top:12px;color:var(--green);font-size:14px}.status.error{color:var(--red)}.item{padding:14px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#100b1e}.item strong{display:block}.item small{color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.notice{border:1px solid #6b4c28;background:#2b1e13;color:#f4d4a1;padding:13px;border-radius:12px;margin:15px 0;font-size:13px}.cover{max-width:100px;max-height:65px;object-fit:cover;border-radius:8px;float:left}@media(max-width:600px){.wrap{padding:15px 12px}.panel{padding:16px}.top{align-items:flex-start}}
+@media(max-width:700px){
+.wrap{padding:12px 10px}.panel{padding:14px;border-radius:14px}
+.grid{grid-template-columns:minmax(0,1fr);gap:18px}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tabs button{width:100%;min-height:48px;padding:10px 8px;font-size:13px}
+.top{align-items:stretch}.top>a{align-self:flex-start}
+input,textarea,select{font-size:16px;min-height:48px;padding:12px}
+textarea{min-height:110px}
+button,.btn{min-height:48px;padding:12px 15px;font-size:15px}
+.actions button{flex:1 1 110px}
+.item{overflow-wrap:anywhere}.cover{float:none;display:block;margin:8px 0}
+}
+
+/* تحسينات المرحلة الأولى: لوحة الإدارة على الهاتف */
+@media(max-width:700px){
+  body{font-size:15px}
+  .wrap{width:100%;padding:10px 8px}
+  .panel{padding:13px;overflow:hidden}
+  .grid{grid-template-columns:minmax(0,1fr)!important}
+  .field{margin:10px 0 14px}
+  input,textarea,select{width:100%;min-width:0;font-size:16px;min-height:48px;padding:11px}
+  textarea{min-height:110px}
+  button,.btn{min-height:46px;padding:10px 13px}
+  .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .actions button{width:100%;white-space:normal}
+  .tabs{position:sticky;top:0;z-index:20;background:var(--bg);padding:8px 0}
+  .item{min-width:0;overflow-wrap:anywhere}
+  .item img,.cover{float:none;display:block;max-width:100%;height:auto;max-height:180px;object-fit:contain;margin:8px 0}
+  .top{gap:10px}
+  .top>*{max-width:100%}
+  #showForm button[type=submit],#articleForm button[type=submit],#settingsForm button[type=submit]{width:100%;margin:4px 0}
+  #clearShow,#clearArticle{width:100%;margin-top:6px}
+  details .item{margin:8px 0}
+}
+@media(max-width:380px){
+  .tabs{grid-template-columns:minmax(0,1fr)!important}
+  .actions{grid-template-columns:minmax(0,1fr)}
+  h1{font-size:21px}
+}
+</style></head><body><main class="wrap"><header class="top"><div><div class="brand">Cartoon<span>_Intj</span> / الإدارة</div><div class="muted">إدارة المقالات والأنمي والكرتون والصور والإعدادات والإحصائيات من هاتفك</div></div><a href="index.html">← العودة للموقع</a></header>
+<section id="login" class="panel"><h1>تسجيل دخول المسؤول</h1><p class="muted">هذه اللوحة خاصة بصاحب الموقع. لن تعمل قبل ربط مشروع Supabase وإضافة حسابك كمسؤول.</p><div class="field"><label>البريد الإلكتروني</label><input id="email" type="email" autocomplete="username" placeholder="admin@example.com"></div><div class="field"><label>كلمة المرور</label><input id="password" type="password" autocomplete="current-password"></div><button id="loginBtn">تسجيل الدخول</button><div id="loginMsg" class="status"></div><div class="notice">لا تضع كلمة مرورك أو مفاتيح الخدمة السرية داخل ملفات الموقع. استعمل فقط مفتاح anon/public الذي توفره Supabase.</div></section>
+<section id="dashboard" class="hidden"><div class="panel"><div class="top"><div><h1>لوحة التحكم</h1><div id="who" class="muted"></div></div><button class="secondary" id="logoutBtn">تسجيل الخروج</button></div><div class="tabs"><button class="active" data-tab="articles">المقالات</button><button class="secondary" data-tab="shows">الكراتين والحلقات</button><button class="secondary" data-tab="settings">إعدادات الموقع</button><button class="secondary" data-tab="analytics">إحصائيات الزوار</button><button class="secondary" data-tab="support">طلبات الدعم</button><button class="secondary" type="button" id="backupBtn">نسخة احتياطية للبيانات</button></div>
+<div id="articlesTab"><div class="grid"><div><h2 id="articleFormTitle">إضافة مقال جديد</h2><form id="articleForm"><input id="articleId" type="hidden"><div class="field"><label>عنوان المقال</label><input id="articleTitle" required maxlength="180"></div><div class="field"><label>التصنيف</label><select id="articleCategory"><option>كرتون</option><option>أنمي</option><option>تحليل</option><option>أخبار</option></select></div><div class="field"><label>نبذة قصيرة</label><textarea id="articleExcerpt" required></textarea></div><div class="field"><label>محتوى المقال</label><textarea id="articleBody" required style="min-height:190px"></textarea></div><div class="field"><label>صورة الغلاف</label><input id="articleImage" type="file" accept="image/*"></div><div class="field"><label>أو رابط صورة موجود</label><input id="articleImageUrl" type="url" placeholder="https://..."></div><div class="field"><label>حالة النشر</label><select id="articlePublished"><option value="true">منشور</option><option value="false">مسودة</option></select></div><button type="submit">حفظ المقال</button> <button type="button" class="secondary" id="clearArticle">تفريغ الحقول</button><div id="articleMsg" class="status"></div></form></div><div><h2>المقالات الحالية</h2><div id="articleList" class="muted">سجّل الدخول لعرض المقالات.</div></div></div></div>
+<div id="showsTab" class="hidden">
+  <div class="grid">
+    <div>
+      <h2 id="showFormTitle">إدارة المسلسلات والحلقات</h2>
+      <div class="field"><label for="recordMode">ما الذي تريد إدارته؟</label><select id="recordMode"><option value="episode">إضافة / تعديل حلقة لمسلسل موجود</option><option value="show">إضافة / تعديل مسلسل</option></select></div>
+      <form id="showForm">
+        <input id="showId" type="hidden"><input id="episodeId" type="hidden">
+        <section id="showFields" class="hidden">
+          <div class="field"><label for="showType">نوع العمل</label><select id="showType"><option value="cartoon">كرتون (مدبلج بالعربية)</option><option value="anime">أنمي (مترجم للعربية)</option></select></div>
+          <div class="field"><label for="showName">اسم المسلسل</label><input id="showName" maxlength="180" placeholder="غامبول أو ناروتو"></div>
+          <div class="field"><label for="showDesc">وصف مختصر</label><textarea id="showDesc"></textarea></div>
+          <div class="field"><label for="showImageFile">صورة الملصق من الهاتف</label><input id="showImageFile" type="file" accept="image/*"></div>
+          <div class="field"><label for="showImage">أو رابط صورة موجودة (اتركه فارغًا للاحتفاظ بالصورة الحالية)</label><input id="showImage" type="url" placeholder="https://..."></div>
+          <div id="currentImageHint" class="muted"></div>
+        </section>
+        <section id="episodeFields">
+          <div class="field"><label for="episodeShowId">اختر مسلسلًا موجودًا</label><select id="episodeShowId" required><option value="">جارٍ تحميل المسلسلات...</option></select></div>
+          <div class="field"><label for="seasonSelect">الموسم</label><select id="seasonSelect"><option value="الموسم الأول">الموسم الأول</option><option value="__new__">+ كتابة موسم جديد</option></select><small class="muted">المطلوب حاليًا نشر حلقات الموسم الأول فقط.</small></div>
+          <div class="field hidden" id="newSeasonWrap"><label for="seasonName">اسم الموسم الجديد</label><input id="seasonName" placeholder="الموسم 1"></div>
+          <p class="muted">عند تعديل حلقة، غيّر بياناتها ثم احفظ؛ سيتم تحديث السجل نفسه. ويمكنك تغيير المسلسل المحدد أيضًا.</p><div class="field"><label for="episodeLabel">اسم الحلقة ورقمها</label><input id="episodeLabel" placeholder="الحلقة 1 - البداية" required></div>
+          <div class="field"><label for="episodeUrl">رابط مشاهدة هذه الحلقة</label><input id="episodeUrl" type="url" placeholder="https://..." required><small class="muted">ضع رابط الحلقة نفسها، وليس رابط صفحة المسلسل أو المنصة. لكل حلقة رابط مستقل.</small></div>
+        </section>
+        <button type="submit" id="saveShowBtn">حفظ الحلقة</button>
+        <button type="button" class="secondary" id="clearShow">إلغاء / تفريغ الحقول</button>
+        <div id="showMsg" class="status" role="status" aria-live="polite"></div>
+      </form>
+      <div class="notice">لإضافة حلقة لا تحتاج إلى إنشاء مسلسل جديد. اختر مسلسلًا من القائمة أعلاه. أضف روابط مصادر رسمية أو مرخّصة فقط.</div>
+    </div>
+    <div><h2>المسلسلات والحلقات المسجلة</h2><div id="showList" class="muted">سجّل الدخول لعرض البيانات.</div></div>
+  </div>
+</div>
+
+<div id="settingsTab" class="hidden"><h2>إعدادات الصفحة الرئيسية وشريط الإضافات</h2><p class="muted">تحكم في ظهور شريط «آخر ما تم نشره» ومحتواه وسرعته وألوانه. جميع القيم تحفظ في جدول site_settings الموجود.</p><form id="settingsForm"><div class="grid"><div><div class="field"><label>عنوان قسم الأنمي</label><input id="settingAnimeTitle" placeholder="الأنميات المشهورة"></div><div class="field"><label>عنوان قسم الكرتون</label><input id="settingCartoonTitle" placeholder="أشهر مسلسلات الكرتون المدبلجة"></div><div class="field"><label>وصف الموقع</label><textarea id="settingDescription" placeholder="وصف يظهر في الصفحة الرئيسية"></textarea></div></div><div><h2>شريط آخر ما تم نشره</h2><div class="field"><label><input id="settingLatestEnabled" type="checkbox" style="width:auto;min-height:0"> إظهار الشريط</label></div><div class="field"><label for="settingLatestTitle">عنوان الشريط</label><input id="settingLatestTitle" maxlength="80"></div><div class="field"><label for="settingLatestBadge">شارة الشريط</label><input id="settingLatestBadge" maxlength="40"></div><div class="field"><label for="settingLatestSource">مصدر البطاقات</label><select id="settingLatestSource"><option value="latest">أحدث الأعمال والمقالات تلقائيًا</option><option value="shows">أحدث الأعمال فقط</option><option value="articles">أحدث المقالات فقط</option><option value="pinned">أعمال أختارها يدويًا</option></select></div><div class="field"><label for="settingLatestShows">الأعمال المختارة (يُستخدم هذا الحقل عند اختيار يدوي)</label><select id="settingLatestShows" multiple size="6"></select><small class="muted">يمكن تحديد أكثر من عمل باستخدام اختيار الهاتف/الحاسوب.</small></div><div class="grid"><div class="field"><label for="settingLatestDirection">اتجاه الحركة</label><select id="settingLatestDirection"><option value="ltr">من اليسار إلى اليمين</option><option value="rtl">من اليمين إلى اليسار</option></select></div><div class="field"><label for="settingLatestSpeed">مدة الدورة بالثواني (18–90)</label><input id="settingLatestSpeed" type="number" min="18" max="90" step="1"></div><div class="field"><label for="settingLatestCount">عدد البطاقات (3–12)</label><input id="settingLatestCount" type="number" min="3" max="12" step="1"></div><div class="field"><label for="settingLatestRefresh">تحديث تلقائي احتياطي بالثواني (30–300)</label><input id="settingLatestRefresh" type="number" min="30" max="300" step="10"></div></div><div class="grid"><div class="field"><label for="settingLatestBg1">لون الخلفية الأول</label><input id="settingLatestBg1" type="color"></div><div class="field"><label for="settingLatestBg2">لون الخلفية الثاني</label><input id="settingLatestBg2" type="color"></div><div class="field"><label for="settingLatestBorder">لون الإطار</label><input id="settingLatestBorder" type="color"></div></div></div></div><button type="submit">حفظ جميع إعدادات الموقع</button><div id="settingsMsg" class="status" role="status" aria-live="polite"></div></form><div class="notice">تحتاج التغييرات إلى وجود جدول site_settings وسياسات القراءة/الكتابة المعدّة مسبقًا. لم تتم إضافة جدول جديد أو حذف بيانات.</div></div>
+<div id="supportTab" class="hidden"><div class="top"><div><h2>طلبات الدعم الواردة</h2><p class="muted">رسائل الزوار المرسلة من زر «طلب الدعم» في الموقع.</p></div><button type="button" class="secondary" id="refreshSupport">تحديث</button></div><div id="supportList" class="muted">سجّل الدخول لعرض الطلبات.</div></div>
+<div id="analyticsTab" class="hidden">
+  <div class="top" style="margin-top:8px">
+    <div><h2>إحصائيات الزوار</h2><div class="muted">بيانات تقريبية مجمّعة؛ لا نخزّن عناوين IP أو أسماء الزوار.</div></div>
+    <div class="actions"><select id="analyticsRange" aria-label="الفترة الزمنية"><option value="1">اليوم</option><option value="7">آخر 7 أيام</option><option value="30" selected>آخر 30 يومًا</option><option value="365">آخر 12 شهرًا</option></select><button type="button" class="secondary" id="refreshAnalytics">تحديث الإحصائيات</button><button type="button" class="secondary" id="auditAssetsBtn">فحص الروابط والصور</button></div>
+  </div>
+  <div class="grid">
+    <div class="item"><small>زوار اليوم</small><strong id="visToday">—</strong></div>
+    <div class="item"><small>الزوار في الفترة المحددة</small><strong id="visTotal">—</strong></div>
+    <div class="item"><small>مشاهدات الصفحات</small><strong id="visViews">—</strong></div>
+    <div class="item"><small>متوسط مدة الزيارة</small><strong id="visAvg">—</strong></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div><h2>البلدان والمدن</h2><div id="visPlaces" class="muted">سجّل الدخول لعرض البيانات.</div></div>
+    <div><h2>أحدث الزيارات</h2><div id="visRecent" class="muted">لا توجد بيانات بعد.</div></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div><h2>مصادر الزيارات</h2><div id="visSources" class="muted">لا توجد بيانات بعد.</div></div>
+    <div><h2>الأجهزة</h2><div id="visDevices" class="muted">لا توجد بيانات بعد.</div></div>
+    <div><h2>المتصفحات</h2><div id="visBrowsers" class="muted">لا توجد بيانات بعد.</div></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div><h2>الأعمال الأكثر مشاهدة</h2><div id="topShows" class="muted">لا توجد بيانات بعد.</div></div>
+    <div><h2>الحلقات الأكثر مشاهدة</h2><div id="topEpisodes" class="muted">لا توجد بيانات بعد.</div></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div><h2>المقالات الأكثر مشاهدة</h2><div id="topArticles" class="muted">لا توجد بيانات بعد.</div></div>
+    <div><h2>كلمات البحث داخل الموقع</h2><div id="searchTerms" class="muted">تتطلب ترحيل المرحلة الثانية.</div></div>
+  </div>
+  <div style="margin-top:18px"><h2>الصفحات الأكثر زيارة</h2><div id="visPages" class="muted">لا توجد بيانات بعد.</div></div>
+  <div class="grid" style="margin-top:18px">
+    <div><h2>سجل نشاط الإدارة</h2><div id="adminActivity" class="muted">تتطلب ترحيل المرحلة الثانية.</div></div>
+    <div><h2>نتائج فحص الروابط والصور</h2><div id="assetAudit" class="muted">اضغط «فحص الروابط والصور» لبدء الفحص من المتصفح.</div></div>
+  </div>
+  <p class="muted" style="margin-top:16px">اختر اليوم أو الأسبوع أو الشهر أو السنة لتصفية الإحصائيات. وقت الدخول معروض بتوقيت الخادم. المدينة والبلد تقدير تقريبي من شبكة الاستضافة، وقد لا يتوفران لكل زيارة. مدة الزيارة تُحسب من إشارات دورية، وقد تكون أقل من الوقت الفعلي عند إغلاق المتصفح فجأة.</p>
+  <div id="analyticsMsg" class="status"></div>
+</div>
+</div></section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="admin.js"></script></body></html>
